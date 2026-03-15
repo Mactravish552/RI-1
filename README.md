@@ -23,4 +23,4 @@ node nomeDoArquivo.js
 ### 4. Descrição dos Exercícios
 RI1: Disputa RPG
 
-É uma disputa entre 7 facções usando o sistema S.P.E.C.I.A.L. para realizar comparações 1x1 e ver quem ganha em cada atributo.
+É uma disputa entre 7 facções de Fallout 4 usando o sistema S.P.E.C.I.A.L. para realizar comparações 1x1 e ver quem ganha em cada atributo.
